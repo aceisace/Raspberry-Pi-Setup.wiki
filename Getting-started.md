@@ -24,7 +24,7 @@ Insert the microSD in the Raspberry Pi and add a microUSB cable for power. After
 On any new computer, you need to configure it before using. The Raspbery Pi is no exception to that.
 To start, type `sudo raspi-config` in the Terminal. 
 
-First thing first, from the advanced options, choose **expand filesystem**. This will let you utilise the whole space on the microSD card.
+First thing first, from the advanced options, choose **expand filesystem**. This will let you utilise the whole space on the microSD card. Alternatively, you can type `sudo raspi-config --expand-rootfs` in the Terminal.
 
 Next, I'd recommend to *enable VNC* (assuming you have flashed Raspbian Stretch with Desktop) via the interfacing options. Doing so will allow you to access the screen from the Raspberry via [VNC Viewer](https://www.realvnc.com/).
 
