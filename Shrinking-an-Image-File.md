@@ -24,4 +24,4 @@ Copy the [bash file](https://github.com/aceisace/Raspberry-Pi-Setup/blob/master/
 
 If you need to overwrite the image (just shrink the original), use:
 
-`sudo bash raspbian-shrink.sh imagefile.img`
+`sudo bash raspbian-shrink.sh -f imagefile.img`
