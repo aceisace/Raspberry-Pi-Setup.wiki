@@ -18,4 +18,10 @@ Andrew Oakley knew of this problem and created a user-friendly bash script. It t
 
 ## Usage
 Copy the [bash file](https://github.com/aceisace/Raspberry-Pi-Setup/blob/master/raspbian-shrink) to a Linux OS and execute
+`sudo chmod +x raspbian-shrink.sh` in the folder containing the bash file. Then, move the image to the same folder as the bash file. To use the bash file, use:
+
 `sudo bash raspbian-shrink.sh [ -f ] [ -m FREESPACEMB ] imagename.img [ output.img ]`
+
+If you need to overwrite the image (just shrink the original), use:
+
+`sudo bash raspbian-shrink.sh imagefile.img`
