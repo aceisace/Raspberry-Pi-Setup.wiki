@@ -18,4 +18,4 @@ Andrew Oakley knew of this problem and created a user-friendly bash script. It t
 
 ## Usage
 Copy the [bash file](https://github.com/aceisace/Raspberry-Pi-Setup/blob/master/raspbian-shrink) to a Linux OS and execute
-`sudo raspbian-shrink [ -f ] [ -m FREESPACEMB ] imagename.img [ output.img ]`
+`sudo bash raspbian-shrink.sh [ -f ] [ -m FREESPACEMB ] imagename.img [ output.img ]`
